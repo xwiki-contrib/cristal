@@ -2351,15 +2351,15 @@ importers:
       '@xwiki/platform-fn-utils':
         specifier: 'catalog:'
         version: 18.10.0-1793113903
-      '@xwiki/platform-macros-api':
-        specifier: 'catalog:'
-        version: 18.10.0-1793113903
       '@xwiki/platform-model-reference-api':
         specifier: 'catalog:'
         version: 18.10.0-1793113903(inversify@8.2.4(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(rolldown@1.2.15)(rollup@4.63.0)(vite@7.3.8(@types/node@26.3.0)(jiti@2.7.0)(lightningcss@1.33.0)(sugarss@5.0.1(postcss@8.5.32))(tsx@4.23.15)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
       '@xwiki/platform-model-remote-url-api':
         specifier: 'catalog:'
         version: 18.10.0-1793113903(inversify@8.2.4(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(rolldown@1.2.15)(rollup@4.63.0)(vite@7.3.8(@types/node@26.3.0)(jiti@2.7.0)(lightningcss@1.33.0)(sugarss@5.0.1(postcss@8.5.32))(tsx@4.23.15)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
+      '@xwiki/platform-uniast-api':
+        specifier: 'catalog:'
+        version: 18.10.0-1793113903
     devDependencies:
       '@xwiki/cristal-dev-config':
         specifier: workspace:*
@@ -3958,6 +3958,9 @@ importers:
   core/xwiki/xwiki-macros:
     dependencies:
       '@xwiki/platform-macros-api':
+        specifier: 'catalog:'
+        version: 18.10.0-1793113903
+      '@xwiki/platform-uniast-api':
         specifier: 'catalog:'
         version: 18.10.0-1793113903
     devDependencies:
