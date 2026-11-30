@@ -102,37 +102,39 @@ catalog:
   '@vitest/coverage-v8': 5.1.2
   '@vue/devtools-api': 8.2.1
   '@vue/test-utils': 2.6.0
-  '@xwiki/platform-api': 18.10.0
-  '@xwiki/platform-attachments-api': 18.10.0
-  '@xwiki/platform-attachments-default': 18.10.0
-  '@xwiki/platform-authentication-api': 18.10.0
-  '@xwiki/platform-backend-api': 18.10.0
-  '@xwiki/platform-collaboration-api': 18.10.0
-  '@xwiki/platform-configuration-api': 18.10.0
-  '@xwiki/platform-document-api': 18.10.0
-  '@xwiki/platform-dsapi': 18.10.0
-  '@xwiki/platform-editors-blocknote-headless': 18.10.0
-  '@xwiki/platform-editors-blocknote-react': 18.10.0
-  '@xwiki/platform-fn-utils': 18.10.0
-  '@xwiki/platform-hierarchy-api': 18.10.0
-  '@xwiki/platform-hierarchy-xwiki': 18.10.0
-  '@xwiki/platform-icons': 18.10.0
-  '@xwiki/platform-link-suggest-api': 18.10.0
-  '@xwiki/platform-link-suggest-xwiki': 18.10.0
-  '@xwiki/platform-macros-api': 18.10.0
-  '@xwiki/platform-macros-service': 18.10.0
-  '@xwiki/platform-markdown-syntax-config': 18.10.0
-  '@xwiki/platform-model-api': 18.10.0
-  '@xwiki/platform-model-reference-api': 18.10.0
-  '@xwiki/platform-model-remote-url-api': 18.10.0
-  '@xwiki/platform-navigation-tree-api': 18.10.0
-  '@xwiki/platform-syntaxes-config': 18.10.0
-  '@xwiki/platform-tool-apiextractorconfig': 18.10.0
-  '@xwiki/platform-tool-tsconfig': 18.10.0
-  '@xwiki/platform-uniast-api': 18.10.0
-  '@xwiki/platform-uniast-markdown': 18.10.0
-  '@xwiki/platform-uniast-markdown-xwiki': 18.10.0
-  '@xwiki/platform-xwiki-utils': 18.10.0
+  ## Accept the timestamped snapshots of the next @xwiki/platform version, but not its feature branch builds
+  ## (e.g., 19.0.0-feature-deploy-jakartaee10-1795455009), which semver ranks above the timestamps.
+  '@xwiki/platform-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-attachments-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-attachments-default': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-authentication-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-backend-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-collaboration-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-configuration-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-document-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-dsapi': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-editors-blocknote-headless': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-editors-blocknote-react': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-fn-utils': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-hierarchy-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-hierarchy-xwiki': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-icons': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-link-suggest-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-link-suggest-xwiki': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-macros-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-macros-service': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-markdown-syntax-config': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-model-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-model-reference-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-model-remote-url-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-navigation-tree-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-syntaxes-config': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-tool-apiextractorconfig': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-tool-tsconfig': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-uniast-api': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-uniast-markdown': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-uniast-markdown-xwiki': '>=19.0.0-0 <19.0.0-a'
+  '@xwiki/platform-xwiki-utils': '>=19.0.0-0 <19.0.0-a'
   async-lock: 1.5.0
   axios: 1.21.1
   comlink: 4.4.2
