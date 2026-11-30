@@ -20,6 +20,19 @@
 
 import localConfig from "./vite.config";
 import { vitestVue as defaultConfig } from "@xwiki/cristal-dev-config";
-import { mergeConfig } from "vitest/config";
+import { defineConfig, mergeConfig } from "vitest/config";
 
-export default mergeConfig(defaultConfig, localConfig);
+export default mergeConfig(
+  mergeConfig(defaultConfig, localConfig),
+  defineConfig({
+    test: {
+      server: {
+        deps: {
+          // Some @xwiki/platform packages (e.g., @xwiki/platform-minimal-syntax-config) export their TypeScript
+          // sources, which Node cannot load from node_modules. Inlining lets Vitest transform them.
+          inline: [/@xwiki\/platform-/],
+        },
+      },
+    },
+  }),
+);

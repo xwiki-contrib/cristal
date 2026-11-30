@@ -35,6 +35,7 @@ import {
 } from "@xwiki/platform-uniast-markdown";
 import { debounce } from "lodash-es";
 import {
+  computed,
   inject,
   onMounted,
   onUnmounted,
@@ -54,7 +55,7 @@ import type {
   CollaborationManagerProvider,
 } from "@xwiki/platform-collaboration-api";
 import type { DocumentService } from "@xwiki/platform-document-api";
-import type { ContextForMacros } from "@xwiki/platform-editors-blocknote-headless";
+import type { HeadlessEditorOptions } from "@xwiki/platform-editors-blocknote-headless";
 import type { BlockType } from "@xwiki/platform-editors-blocknote-react";
 import type { MacrosService } from "@xwiki/platform-macros-service";
 import type { ModelReferenceHandlerProvider } from "@xwiki/platform-model-reference-api";
@@ -119,9 +120,7 @@ const titlePlaceholder = modelReferenceHandler?.getTitle(
   currentPageReference.value!,
 );
 
-const editorProps = shallowRef<
-  InstanceType<typeof CBlockNoteView>["$props"]["editorProps"] | null
->(null);
+const syntaxId = ref<string | null>(null);
 
 const editorContent = shallowRef<BlockType[] | null>(null);
 
@@ -151,12 +150,23 @@ const blockNoteToUniAst = new BlockNoteToUniAstConverter(
 // Saving status
 const saveStatus = ref<SaveStatus>(SaveStatus.SAVED);
 
-// Context for macros
-const contextForMacros: ContextForMacros = {
-  openParamsEditor(/*macro, params, update*/) {
-    alert("TODO: params editor for macros in Cristal");
-  },
-};
+const editorOptions = computed<HeadlessEditorOptions | null>(() =>
+  syntaxId.value
+    ? {
+        serviceContainer: container,
+        // Realtime collaboration is disabled for editor instances without a name.
+        name: "content",
+        syntax: syntaxId.value,
+        // TODO: make this customizable
+        // https://jira.xwiki.org/browse/CRISTAL-457
+        lang: "en",
+        label: t("blocknote.editor.label"),
+        appearance: { theme: "light" },
+        collaboration: collaboration.value,
+        features: { macros: { list: macrosService.list() } },
+      }
+    : null,
+);
 
 /**
  * Setup the editor and title input using the fetched page's content
@@ -190,14 +200,7 @@ async function loadEditor(currentPage: PageData | undefined): Promise<void> {
     return;
   }
 
-  editorProps.value = {
-    theme: "light",
-    // TODO: make this customizable
-    // https://jira.xwiki.org/browse/CRISTAL-457
-    lang: "en",
-    label: t("blocknote.editor.label"),
-    syntax: syntaxConfig,
-  };
+  syntaxId.value = syntaxConfig.id;
 
   const uniAst = await markdownToUniAst.parseMarkdown(currentPage.source);
 
@@ -384,21 +387,15 @@ onBeforeRouteLeave(() => {
       <div class="doc-content">
         <span v-if="unknownSyntax">{{ unknownSyntax }}</span>
 
-        <span v-else-if="!editorProps || !editorContent">Loading...</span>
+        <span v-else-if="!editorOptions || !editorContent">Loading...</span>
 
         <template v-else>
           <div class="editor-centerer">
             <div class="editor">
               <CBlockNoteView
                 ref="editorInstance"
-                :editor-props
-                :editor-content
-                :deps-container="container"
-                :collaboration
-                :macros="{
-                  ctx: contextForMacros,
-                  list: macrosService.list(),
-                }"
+                :options="editorOptions"
+                :content="editorContent"
                 @instant-change="saveStatus = SaveStatus.UNSAVED"
                 @debounced-change="save"
               />

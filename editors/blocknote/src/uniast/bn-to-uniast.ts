@@ -312,20 +312,6 @@ export class BlockNoteToUniAstConverter {
       case "toggleListItem":
         throw new Error("toggleListItem blocks cannot be converted to UniAst");
 
-      case "xwikiDefinitionListItem":
-        throw new Error(
-          "xwikiDefinitionListItem blocks cannot be converted to UniAst",
-        );
-
-      case "xwikiGroup":
-        throw new Error("xwikiGroup blocks cannot be converted to UniAst");
-
-      case "xwikiMacroBlock":
-        throw new Error("xwikiMacroBlock blocks cannot be converted to UniAst");
-
-      case "xwikiRaw":
-        throw new Error("xwikiRaw blocks cannot be converted to UniAst");
-
       default:
         assertUnreachable(block);
     }
