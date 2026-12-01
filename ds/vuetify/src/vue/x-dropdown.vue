@@ -25,12 +25,9 @@ defineProps<DropdownProps>();
 </script>
 <template>
   <!-- v-menu needs to be attached inside Cristal DOM to fix its z-index.
-       We also reset the default z-index to set it in the style section. -->
-  <v-menu
-    :close-on-content-click="false"
-    attach="#xwCristalApp"
-    z-index="initial"
-  >
+       The z-index must be a number, equal to --cr-z-index-dropdown: Vuetify stacks the overlays opened from the
+       dropdown above it, which fails with a non-numeric value. -->
+  <v-menu :close-on-content-click="false" attach="#xwCristalApp" :z-index="900">
     <template #activator="{ props }">
       <!-- @vue-expect-error click is not part of the API. We need to improve
       Abstract Components type declaration to support generic html elements
@@ -42,8 +39,3 @@ defineProps<DropdownProps>();
     <slot></slot>
   </v-menu>
 </template>
-<style scoped>
-.v-overlay {
-  z-index: var(--cr-z-index-dropdown);
-}
-</style>

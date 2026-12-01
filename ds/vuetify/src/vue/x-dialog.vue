@@ -26,8 +26,9 @@ defineProps<{
 
 <template>
   <!-- v-dialog needs to be attached inside Cristal DOM to fix its z-index.
-       We also reset the default z-index to set it in the style section. -->
-  <v-dialog :width="width" attach="#view" scrollable z-index="initial">
+       The z-index must be a number, equal to --cr-z-index-dialog: Vuetify stacks the overlays opened from the
+       dialog (e.g., select menus) above it, which fails with a non-numeric value. -->
+  <v-dialog :width="width" attach="#view" scrollable :z-index="800">
     <template #activator="{ props }">
       <span v-bind="props">
         <slot name="activator" />
@@ -47,10 +48,6 @@ defineProps<{
 </template>
 
 <style scoped>
-.v-overlay {
-  z-index: var(--cr-z-index-dialog);
-}
-
 :deep(.v-card-actions) {
   padding: var(--cr-spacing-large);
 }
