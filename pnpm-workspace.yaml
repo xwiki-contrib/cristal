@@ -173,7 +173,7 @@ catalog:
   publint: 0.3.25
   reflect-metadata: 0.2.2
   rimraf: 6.1.4
-  tar: 7.5.22
+  tar: 8.1.0
   ts-essentials: 10.2.1
   ts-node: 10.9.2
   tsx: 4.23.15
@@ -242,6 +242,7 @@ minimumReleaseAgeExclude:
   - '@xwiki/platform-uniast-react-jsx@18.10.0'
   - '@xwiki/platform-xwiki-model-api@18.10.0'
   - '@xwiki/platform-xwiki-utils@18.10.0'
+  - tar@8.1.0
 
 overrides:
   ## Dedupe yjs to a single instance: @hocuspocus/provider (^13.6.8) otherwise resolves to a different patch
