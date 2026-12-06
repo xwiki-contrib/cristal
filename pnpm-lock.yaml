@@ -336,8 +336,8 @@ catalogs:
       specifier: 1.5.0
       version: 1.5.0
     axios:
-      specifier: 1.21.1
-      version: 1.21.1
+      specifier: 1.22.0
+      version: 1.22.0
     comlink:
       specifier: 4.4.2
       version: 4.4.2
@@ -889,7 +889,7 @@ importers:
         version: 19.0.0-1795817626(reflect-metadata@0.2.2)
       axios:
         specifier: 'catalog:'
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       js-cookie:
         specifier: 'catalog:'
         version: 3.0.8
@@ -1035,7 +1035,7 @@ importers:
         version: 1.5.0
       axios:
         specifier: 'catalog:'
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       js-cookie:
         specifier: 'catalog:'
         version: 3.0.8
@@ -1230,7 +1230,7 @@ importers:
         version: 19.0.0-1795817626(reflect-metadata@0.2.2)
       axios:
         specifier: 'catalog:'
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       js-cookie:
         specifier: 'catalog:'
         version: 3.0.8
@@ -4352,7 +4352,7 @@ importers:
         version: 19.0.0-1795817626(reflect-metadata@0.2.2)
       axios:
         specifier: 'catalog:'
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       electron:
         specifier: 43.8.13
         version: 43.8.13(supports-color@10.2.2)
@@ -4445,7 +4445,7 @@ importers:
         version: 19.0.0-1795817626(reflect-metadata@0.2.2)
       axios:
         specifier: 'catalog:'
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       electron:
         specifier: 43.8.13
         version: 43.8.13(supports-color@10.2.2)
@@ -4547,7 +4547,7 @@ importers:
         version: 19.0.0-1795817626(reflect-metadata@0.2.2)
       axios:
         specifier: 'catalog:'
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       electron:
         specifier: 43.8.13
         version: 43.8.13(supports-color@10.2.2)
@@ -7790,8 +7790,8 @@ packages:
   aws4@1.13.2:
     resolution: {integrity: sha512-lHe62zvbTB5eEABUVi/AwVh0ZKY9rMMDhmm+eeyuuUQbQ3+J+fONVQOZyj+DdrvD4BY33uYniyRJ4UJIaSKAfw==}
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   bail@2.0.2:
     resolution: {integrity: sha512-0xO6mYd7JB2YesxDKplafRpsiOzPt9V02ddPCLbY1xYGPOX24NTyN50qnUxgCPcSoYMhKpAuBTjQoRZCAkUDRw==}
@@ -9947,10 +9947,6 @@ packages:
   proxy-addr@2.0.8:
     resolution: {integrity: sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   pstree.remy@1.1.8:
     resolution: {integrity: sha512-77DZwxQmxKnu3aR542U+X8FypNzbfJ+C5XQDk3uWjWxn6151aIMGthWYRXTqT1E5oJvg+ljaa2OJi+VfvCOQ8w==}
@@ -13698,12 +13694,11 @@ snapshots:
 
   aws4@1.13.2: {}
 
-  axios@1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2):
+  axios@1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@10.2.2))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@10.2.2)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -16359,8 +16354,6 @@ snapshots:
     dependencies:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
-
-  proxy-from-env@2.1.0: {}
 
   pstree.remy@1.1.8: {}
 
