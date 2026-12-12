@@ -495,8 +495,8 @@ catalogs:
       specifier: 3.3.14
       version: 3.3.14
     vuetify:
-      specifier: 4.3.5
-      version: 4.3.5
+      specifier: 4.4.0
+      version: 4.4.0
     xml-escape:
       specifier: 1.1.0
       version: 1.1.0
@@ -4172,7 +4172,7 @@ importers:
         version: 11.4.24(vue@3.5.46(typescript@6.0.3))
       vuetify:
         specifier: 'catalog:'
-        version: 4.3.5(@floating-ui/dom@1.8.0)(typescript@6.0.3)(vue-i18n@11.4.24(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
+        version: 4.4.0(@floating-ui/dom@1.8.0)(typescript@6.0.3)(vue-i18n@11.4.24(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
     devDependencies:
       '@vue/test-utils':
         specifier: 'catalog:'
@@ -11014,10 +11014,10 @@ packages:
       typescript:
         optional: true
 
-  vuetify@4.3.5:
-    resolution: {integrity: sha512-X8TnMiylCsr3+qMpwMMCEnKCV88RDLjnqUR7RTGPsc2hVTan9o2XcZApcN+SHf0WdgfHD7iw8Cxwq84Tp1aVkw==}
+  vuetify@4.4.0:
+    resolution: {integrity: sha512-t8xNtOfuvw0qONEiFwSx5PeS1xPkcJNo4DPfu0X7s9DTt/XIkN3Qtd1d1KFHTmziCmgcv2Dih12/guxf3neVzw==}
     peerDependencies:
-      typescript: '>=4.7'
+      typescript: '>=5.4'
       vite-plugin-vuetify: '>=2.1.0'
       vue: ^3.5.0 || ^3.6.0-0
       webpack-plugin-vuetify: '>=3.1.0'
@@ -17641,7 +17641,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  vuetify@4.3.5(@floating-ui/dom@1.8.0)(typescript@6.0.3)(vue-i18n@11.4.24(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3)):
+  vuetify@4.4.0(@floating-ui/dom@1.8.0)(typescript@6.0.3)(vue-i18n@11.4.24(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@vuetify/v0': 1.2.3(@floating-ui/dom@1.8.0)(vue-i18n@11.4.24(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
       vue: 3.5.46(typescript@6.0.3)
