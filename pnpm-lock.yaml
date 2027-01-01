@@ -423,8 +423,8 @@ catalogs:
       specifier: 4.1.2
       version: 4.1.2
     nodemon:
-      specifier: 3.1.14
-      version: 3.1.14
+      specifier: 3.1.15
+      version: 3.1.15
     nx:
       specifier: 24.1.0
       version: 24.1.0
@@ -5645,7 +5645,7 @@ importers:
         version: 19.0.0-1795817626
       nodemon:
         specifier: 'catalog:'
-        version: 3.1.14
+        version: 3.1.15
       ts-node:
         specifier: 'catalog:'
         version: 10.9.2(@types/node@26.3.0)(typescript@6.0.3)
@@ -9585,8 +9585,8 @@ packages:
   node-int64@0.4.0:
     resolution: {integrity: sha512-O5lz91xSOeoXP6DulyHfllpq+Eg00MWitZIbtPfoSEvqIHdl5gfcY6hYzDWnj0qD5tz52PI08u9qUvSVeUBeHw==}
 
-  nodemon@3.1.14:
-    resolution: {integrity: sha512-jakjZi93UtB3jHMWsXL68FXSAosbLfY0In5gtKq3niLSkrWznrVBzXFNOEMJUfc9+Ke7SHWoAZsiMkNP3vq6Jw==}
+  nodemon@3.1.15:
+    resolution: {integrity: sha512-hy/B4bG2p1SQCXtc6ORdtcyJ6ZjRNcT+9hA+81E880zSGb/NWBEdCDguhvN35UH2DWIEErftboFQpVw9Q9AbYw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -15899,7 +15899,7 @@ snapshots:
 
   node-int64@0.4.0: {}
 
-  nodemon@3.1.14:
+  nodemon@3.1.15:
     dependencies:
       chokidar: 3.6.0
       debug: 4.4.3(supports-color@5.5.0)
